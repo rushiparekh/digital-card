@@ -1,0 +1,91 @@
+<html>
+<head>
+<title>Business Card</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=1" />
+<link rel="shortcut icon" href="logo2.jpg"  />
+<!-- Link to font Awesome -->
+ <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css" integrity="sha384-oS3vJWv+0UjzBfQzYUhtDYW+Pj2yciDJxpsK1OYPAYjqT085Qq/1cq5FLXAZQ7Ay" crossorigin="anonymous">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<script>
+ function flip(event){
+	console.log("in");
+	var element1 = document.getElementById("flipIt");
+	console.log(element1);
+	if(element1.style.transform == "rotateY(0deg)") {
+	  element1.style.transform = "rotateY(180deg)";
+	}
+	else {
+	  element1.style.transform = "rotateY(0deg)";
+	}
+};
+</script>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script async src="//jsfiddle.net/james2doyle/qsQun/embed/js,html,css,result/dark/"></script>
+<body>
+	<div class="card-wrapper" id="flip">
+        <div class="card"  id='flipIt' >
+		 
+			<div class="card-back">
+                <img src="./LOGO1.png" alt="">	
+				<div class="bottom-right" >
+					<a onclick="flip(event);" id="mycard" style="font-size:30px"><i class="fas fa-arrow-circle-right ffa imgeff effect4"></i></a>
+				</div> 
+			</div>
+			
+			
+            <div class="card-front">
+                <div class="left">
+                    <img src="./LOGO1.png" alt="">
+                </div>
+                <div class="right">
+					
+                    <div class="person right-content" style="margin-left: 42px;">
+                        <i class="fas fa-user-alt"></i>
+                        <div>
+                            <h4>Rushi Parekh</h4>
+                            <p>Web Developer</p>
+                        </div>
+                    </div>
+                    <div class="phone right-content">
+                        <i class="fas fa-mobile-alt"></i>
+                        <div>
+                            <a style="text-decoration:none;color:white" href="tel:9537567902"><p>9537567902</p></a>
+                        </div>
+                    </div>
+
+                    <div class="email right-content">
+                        <i class="fas fa-envelope-open-text"></i>
+                        <div>
+                            <a style="text-decoration:none;color:white" href="mailto:rushiparekh22@gmail.com"><p>rushiparekh22@gmail.com</p></a>
+                        </div>
+                    </div>
+
+                    <div class="location right-content">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <a style="text-decoration:none;color:white" href="https://goo.gl/maps/AS3UzqudvcUbv3Ux8"><p>Location</p>
+							<p>Surat</p></a>
+                        </div>
+                    </div>
+					<div class="bottom-right">
+						<a href="Rushi-Parekh.vcf" style="text-decoration: none;color: aliceblue;"><i class="fas fa-download"></i>
+						Save Contact</a>
+						<a onclick="flip(event);" style="font-size: 23px;margin-left: 200px;"><i id="mycard2" class="fas fa-arrow-circle-left ffa imgeff effect4"></i></a>
+					</div>
+                </div>
+            </div>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+           
+        </div>
+    </div>
+</body>
+</html>
